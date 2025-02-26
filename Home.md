@@ -15,9 +15,10 @@ npx @wordpress/create-block@latest tankstelle-block --variant=dynamic
 ## Wichtige Dateien und deren Funktion
 Während der Entwicklung standen drei zentrale Dateien im Fokus:
 - **block.json**: Enthält die Konfiguration und Metadaten des Blocks.
-- **edit.js** (Frontend): Steuert die Darstellung und Bearbeitung im Gutenberg-Editor.
-- **render.php** (Backend): Definiert die serverseitige Darstellung des Blocks.
-- - test
+- **edit.js**: Steuert die Darstellung und Bearbeitung im Gutenberg-Editor.
+- **render.php (serverseitige) **: Verarbeitet die Daten und erzeugt den HTML-Output für den Block.
+- **script.js**: Enthält die clientseitige Logik für Sortierung und Live-Suche.
+- **tankstellen_list.php**: Generiert den HTML-Code für jede einzelne Tankstelle und hält damit die Hauptlogik von der Präsentation getrennt.
 
 ## Zusammenarbeit im Team
 Zur kollaborativen Entwicklung wurde das Projekt auf GitHub gehostet und mit Git verwaltet.
