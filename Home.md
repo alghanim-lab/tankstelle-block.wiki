@@ -17,7 +17,7 @@ Während der Entwicklung standen drei zentrale Dateien im Fokus:
 - **block.json**: Enthält die Konfiguration und Metadaten des Blocks.
 - **edit.js** (Frontend): Steuert die Darstellung und Bearbeitung im Gutenberg-Editor.
 - **render.php** (Backend): Definiert die serverseitige Darstellung des Blocks.
--- test
+- - test
 
 ## Zusammenarbeit im Team
 Zur kollaborativen Entwicklung wurde das Projekt auf GitHub gehostet und mit Git verwaltet.
