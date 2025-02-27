@@ -118,3 +118,22 @@ const deleteTankstelle = (index) => {
     Neue Tankstelle hinzufügen
 </button>
 ```
+
+###  Alternative Speicherlösung: WordPress REST AP
+
+Statt die Daten nur lokal im Block-Attribut (setAttributes) zu speichern, kann die WordPress REST API genutzt werden, um die Tankstellen-Daten in der WordPress-Datenbank zu persistieren.
+
+#### Vorteile der REST API:
+
+- Daten bleiben erhalten, auch nach einem Neuladen der Seite.
+
+- Mehrere Nutzer können auf die gleichen Daten zugreifen.
+
+- Skalierbar und erweiterbar, z. B. mit Filter- oder Suchfunktionen.
+
+#### Um die WordPress REST API umzusetzen, benötigt werden folgende Komponenten:
+- Registrierung eigener REST-Endpunkte in der functions.php oder einem Plugin mit `register_rest_route()`.
+- Handler-Funktionen für CRUD-Operationen in PHP (`WP_REST_Request` für POST, GET, PUT, DELETE).
+- Authentifizierung & Berechtigungen, falls nur eingeloggte Nutzer Daten ändern dürfen `current_user_can()`.
+- Client-seitige Fetch-Anfragen in edit.js, um mit der REST API zu kommunizieren.
+
