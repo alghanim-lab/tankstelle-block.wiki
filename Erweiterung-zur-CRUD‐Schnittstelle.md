@@ -49,3 +49,19 @@ const updateTankstelle = (index, field, value) => {
     setAttributes({ fallbackData: JSON.stringify(updatedData) });
 };
 ```
+
+###  3. Tankstelle löschen
+
+- `data.filter((_, i) => i !== index)` Erstellt eine neue Liste mit filter(), die alle Elemente außer dem zu löschenden `(index)` enthält.
+- `_` steht für das aktuelle Element, das nicht benötigt wird.
+
+- Aktualisiert data und fallbackData.
+
+```js
+// Diese Funktion entfernt eine Tankstelle aus der Datenliste:
+const deleteTankstelle = (index) => {
+    const updatedData = data.filter((_, i) => i !== index);
+    setData(updatedData);
+    setAttributes({ fallbackData: JSON.stringify(updatedData) });
+};
+```
