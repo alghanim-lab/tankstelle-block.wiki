@@ -30,7 +30,7 @@ const createTankstelle = (newTankstelle) => {
     setData(updatedData);
     setAttributes({ fallbackData: JSON.stringify(updatedData) });
 };
-
+```
 ### 2. Vorhandene Tankstelle aktualisieren
 
 #### Diese Funktion aktualisiert eine bestimmte Eigenschaft (field) einer Tankstelle:
@@ -50,3 +50,4 @@ const updateTankstelle = (index, field, value) => {
     setData(updatedData);
     setAttributes({ fallbackData: JSON.stringify(updatedData) });
 };
+```
