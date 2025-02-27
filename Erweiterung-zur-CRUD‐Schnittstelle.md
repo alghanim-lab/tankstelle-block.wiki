@@ -18,9 +18,9 @@ Bevor du beginnst, stelle sicher, dass du folgende Tools installiert hast:
 
 - Fügt das neue newTankstelle-Objekt hinzu.
 
-- Aktualisiert den data-State mit setData().
+- Aktualisiert den data-State mit `setData()` und somit setzt die neue Liste als aktuellen State `(data)`
 
-- Speichert die aktualisierten Daten in den Block-Attributen mit setAttributes(). 
+- Speichert die aktualisierten Daten in den Block-Attributen mit `setAttributes()`, sodass sie auch nach einem Speichern erhalten bleibt.
 
 ```js
 // Diese Funktion fügt eine neue Tankstelle zur bestehenden Datenliste hinzu:
@@ -54,8 +54,9 @@ const updateTankstelle = (index, field, value) => {
 
 - `data.filter((_, i) => i !== index)` Erstellt eine neue Liste mit filter(), die alle Elemente außer dem zu löschenden `(index)` enthält.
 - `_` steht für das aktuelle Element, das nicht benötigt wird.
-
+- `i` ist der aktuelle `Index` – wenn er nicht dem index entspricht, bleibt das Element in der neuen Liste.
 - Aktualisiert data und fallbackData.
+
 
 ```js
 // Diese Funktion entfernt eine Tankstelle aus der Datenliste:
@@ -64,4 +65,54 @@ const deleteTankstelle = (index) => {
     setData(updatedData);
     setAttributes({ fallbackData: JSON.stringify(updatedData) });
 };
+```
+
+## CRUD-Logik in die UI integriert
+### Die Funktionen `updateTankstelle`, `deleteTankstelle` und `createTankstelle` können jetzt direkt in der UI verwendet werden, indem sie mit folgenden React-Komponenten gestaltet werden:
+
+- `TextControl` ermöglicht die Bearbeitung der Tankstellenadresse.
+
+- Neuer `Button` zum Löschen einer Tankstelle aus der Liste.
+
+- Neuer `Button` zum Erstellen einer Tankstelle mit einer zufälligen 'objectid'.
+
+### Beispiel für eine erweiterbare CRUD-API in einem Gutenberg-Block zur Verwaltung von Tankstellen:
+```jsx
+{/* Bootstrap-Grid für die Tankstellenanzeige */}
+<div className="row g-4">
+    {sortedData.slice(0, maxItems || 5).map((item, index) => {
+        const { objectid, adresse } = item.attributes;
+
+        return (
+            <div key={index} className="col-12 col-md-6 col-lg-4">
+                {/* Bootstrap Card für jede Tankstelle */}
+                <div className="card shadow-sm border-0 rounded-4">
+                    <div className="card-body">
+                        <h5 className="card-title fw-bold">⛽ Tankstelle {objectid}</h5>
+                        
+                        {/* Eingabefeld zur Bearbeitung der Adresse */}
+                        <TextControl
+                            label="Adresse"
+                            value={adresse}
+                            onChange={(value) => updateTankstelle(index, "adresse", value)}
+                        />
+                        
+                        {/* Button zum Löschen der Tankstelle */}
+                        <button onClick={() => deleteTankstelle(index)} className="btn btn-danger">
+                            Löschen
+                        </button>
+                    </div>
+                </div>
+            </div>
+        );
+    })}
+</div>
+
+{/* Button zum Erstellen einer neuen Tankstelle */}
+<button 
+    onClick={() => createTankstelle({ attributes: { objectid: Date.now(), adresse: "Neue Adresse" } })} 
+    className="btn btn-primary"
+>
+    Neue Tankstelle hinzufügen
+</button>
 ```
