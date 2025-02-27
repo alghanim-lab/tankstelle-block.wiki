@@ -1,7 +1,7 @@
 # CRUD API für Tankstellen in Gutenberg (`edit.js`)
 
 ## 🔍 Übersicht  
-Diese Dokumentation beschreibt, wie du eine **CRUD-Schnittstelle (Create, Read, Update, Delete)** für die Tankstellen-Daten in einem Gutenberg-Block erweiterst. Alle Änderungen erfolgen **rein in `edit.js`**, ohne zusätzliches PHP-Backend.  
+Diese Dokumentation beschreibt, wie eine **CRUD-Schnittstelle (Create, Read, Update, Delete)** für die Tankstellen-Daten in einem Gutenberg-Block erweitert wird. Alle Änderungen erfolgen **rein in `edit.js`**, ohne zusätzliches PHP-Backend.  
 
 ## 📌 Voraussetzungen  
 Bevor du beginnst, stelle sicher, dass du folgende Tools installiert hast:  
@@ -12,7 +12,7 @@ Bevor du beginnst, stelle sicher, dass du folgende Tools installiert hast:
 
 ## 🛠 CRUD-Funktionen in `edit.js` hinzufügen  
 
-### ✏️ 1. Neue Tankstelle erstellen  
+###  1. Neue Tankstelle erstellen  
 
 ```js
 const createTankstelle = (newTankstelle) => {
