@@ -127,10 +127,9 @@ Statt die Daten nur lokal im Block-Attribut (setAttributes) zu speichern, kann d
 
 #### Vorteile der REST API:
 
-- Daten bleiben erhalten, auch nach einem Neuladen der Seite.
-
+- Die Daten bleiben erhalten, auch nach dem Entfernen des Blocks oder Plugins.. 
+- Für umfangreiche Daten ist eine gute Lösung, dass die Performance höher bleibt 
 - Mehrere Nutzer können auf die gleichen Daten zugreifen.
-
 - Skalierbar und erweiterbar, z. B. mit Filter- oder Suchfunktionen.
 
 #### Um die WordPress REST API umzusetzen, benötigt werden folgende Komponenten:
@@ -140,8 +139,10 @@ Statt die Daten nur lokal im Block-Attribut (setAttributes) zu speichern, kann d
 - Client-seitige Fetch-Anfragen in edit.js, um mit der REST API zu kommunizieren.
 
 ## Weiterführende Quellen
+- [Working with JSON Data in React]( https://www.reacttutorial.com/working-with-json-data-in-react)
+- [Attributen in Gutenberg-Blöcken]( https://developer.wordpress.org/block-editor/reference-guides/block-api/block-attributes/)
 - [Offizielle WordPress REST API-Dokumentation]( https://developer.wordpress.org/rest-api/)
 - [`register_rest_route()` Funktion]( https://developer.wordpress.org/reference/functions/register_rest_route/)
 - [`WP_REST_Request Klasse`](https://developer.wordpress.org/block-editor/reference-guides/block-api/block-attributes/)
 - [`current_user_can()` Funktion](https://developer.wordpress.org/block-editor/getting-started/fundamentals/block-json/#data-storage-in-the-block-with-attributes)
-- [WordPress Block Editor Komponenten](https://developer.wordpress.org/reference/functions/current_user_can/)
+
