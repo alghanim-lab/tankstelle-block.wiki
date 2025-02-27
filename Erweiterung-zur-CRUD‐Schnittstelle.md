@@ -144,5 +144,5 @@ Statt die Daten nur lokal im Block-Attribut (setAttributes) zu speichern, kann d
 - [Offizielle WordPress REST API-Dokumentation]( https://developer.wordpress.org/rest-api/)
 - [`register_rest_route()` Funktion]( https://developer.wordpress.org/reference/functions/register_rest_route/)
 - [`WP_REST_Request Klasse`](https://developer.wordpress.org/reference/classes/wp_rest_request/)
-- [`current_user_can()` Funktion](https://developer.wordpress.org/block-editor/getting-started/fundamentals/block-json/#data-storage-in-the-block-with-attributes)
+- [`current_user_can()` Funktion](https://developer.wordpress.org/reference/functions/current_user_can/)
 
