@@ -12,7 +12,17 @@ Bevor du beginnst, stelle sicher, dass du folgende Tools installiert hast:
 
 ## 🛠 CRUD-Funktionen in `edit.js` hinzufügen  
 
-###  1. Neue Tankstelle erstellen  
+###  1. Neue Tankstelle erstellen 
+
+#### Diese Funktion fügt eine neue Tankstelle zur bestehenden Datenliste hinzu:
+
+- Erstellt eine Kopie der aktuellen data-Liste mit spread ([...]).
+
+- Fügt das neue newTankstelle-Objekt hinzu.
+
+- Aktualisiert den data-State mit setData().
+
+- Speichert die aktualisierten Daten in den Block-Attributen mit setAttributes(). 
 
 ```js
 const createTankstelle = (newTankstelle) => {
