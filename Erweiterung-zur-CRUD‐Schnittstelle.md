@@ -61,9 +61,11 @@ const updateTankstelle = (index, field, value) => {
 ```js
 // Diese Funktion entfernt eine Tankstelle aus der Datenliste:
 const deleteTankstelle = (index) => {
-    const updatedData = data.filter((_, i) => i !== index);
-    setData(updatedData);
-    setAttributes({ fallbackData: JSON.stringify(updatedData) });
+    if (window.confirm("Möchtest du diese Tankstelle wirklich löschen?")) {
+        const updatedData = data.filter((_, i) => i !== index);
+        setData(updatedData);
+        setAttributes({ fallbackData: JSON.stringify(updatedData) });
+    }
 };
 ```
 
