@@ -139,3 +139,9 @@ Statt die Daten nur lokal im Block-Attribut (setAttributes) zu speichern, kann d
 - Authentifizierung & Berechtigungen, falls nur eingeloggte Nutzer Daten ändern dürfen `current_user_can()`.
 - Client-seitige Fetch-Anfragen in edit.js, um mit der REST API zu kommunizieren.
 
+## Weiterführende Quellen
+- [Offizielle WordPress REST API-Dokumentation]( https://developer.wordpress.org/rest-api/)
+- [`register_rest_route()` Funktion]( https://developer.wordpress.org/reference/functions/register_rest_route/)
+- [`WP_REST_Request Klasse`](https://developer.wordpress.org/block-editor/reference-guides/block-api/block-attributes/)
+- [`current_user_can()` Funktion](https://developer.wordpress.org/block-editor/getting-started/fundamentals/block-json/#data-storage-in-the-block-with-attributes)
+- [WordPress Block Editor Komponenten](https://developer.wordpress.org/reference/functions/current_user_can/)
