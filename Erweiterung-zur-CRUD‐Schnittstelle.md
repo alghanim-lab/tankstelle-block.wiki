@@ -119,7 +119,9 @@ const deleteTankstelle = (index) => {
 </button>
 ```
 
-###  Alternative Speicherlösung: WordPress REST AP
+##  Alternative Lösung zur CRUD-Schnittstelle 
+
+### WordPress REST API
 
 Statt die Daten nur lokal im Block-Attribut (setAttributes) zu speichern, kann die WordPress REST API genutzt werden, um die Tankstellen-Daten in der WordPress-Datenbank zu persistieren.
 
