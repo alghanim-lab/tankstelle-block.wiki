@@ -61,6 +61,6 @@ Vorteile:
 ## Deployment mit Git & SSH (für Entwickler)
 ### Falls ein VPS oder ein dediziertes Hosting genutzt wird
 #### Plugin-Repository auf den Server klonen:
-bash ```
+```bash
 git clone https://github.com/deinusername/mein-plugin.git /var/www/html/wp-content/plugins/mein-plugin
 ```
