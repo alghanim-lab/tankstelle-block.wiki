@@ -47,7 +47,7 @@ Vorteile:
 
 # Deployment-Prozess für ein WordPress-Plugin
 ## Lokale Entwicklung & Testing 
-- Plugin auf einer lokalen Umgebung entwickeln (z. B. mit[WordPress Playground](https://playground.wordpress.net/), [Local WP](https://localwp.com/) oder XAMPP).
+- Plugin im Browser oder in einer lokalen Entwicklungsumgebung erstellen (z. B. mit[WordPress Playground](https://playground.wordpress.net/), [Local WP](https://localwp.com/) oder XAMPP).
 - Überprüfung auf Fehler, Sicherheit und Kompatibilität mit anderen Plugins und Themes.
 
 ## Vorbereitung für den Release
