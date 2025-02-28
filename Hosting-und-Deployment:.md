@@ -44,3 +44,23 @@ Vorteile:
 - Eingeschränkte Performance – Ein Raspberry Pi oder ähnliche Geräte sind schwächer als professionelle Server
 - Sicherheitsrisiken – Firewalls, Backups und Updates müssen selbst verwaltet werden
 - Abhängigkeit von Strom & Internet – Bei Ausfällen des Geräts oder Routers ist die Website offline
+
+# Deployment-Prozess für ein WordPress-Plugin
+## Lokale Entwicklung & Testing 
+- Plugin auf einer lokalen Umgebung entwickeln (z. B. mit[WordPress Playground](https://playground.wordpress.net/), [Local WP](https://localwp.com/) oder XAMPP).
+- Überprüfung auf Fehler, Sicherheit und Kompatibilität mit anderen Plugins und Themes.
+
+## Vorbereitung für den Release
+- Versionierung in der readme.txt und plugin.php anpassen.
+- Unnötige Dateien (z. B. .git, node_modules) entfernen.
+
+## Manuelle Bereitstellung auf einer Website (falls privat)
+- Plugin als `.zip`-Datei packen und über das WordPress-Dashboard hochladen.
+- Alternativ per FTP/SFTP in das Verzeichnis `/wp-content/plugins/` kopieren.
+
+## Deployment mit Git & SSH (für Entwickler)
+### Falls ein VPS oder ein dediziertes Hosting genutzt wird
+#### Plugin-Repository auf den Server klonen:
+bash ```
+git clone https://github.com/deinusername/mein-plugin.git /var/www/html/wp-content/plugins/mein-plugin
+```
