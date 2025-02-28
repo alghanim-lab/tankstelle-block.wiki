@@ -60,7 +60,23 @@ Vorteile:
 
 ## Deployment mit Git & SSH (für Entwickler)
 ### Falls ein VPS oder ein dediziertes Hosting genutzt wird
-#### Plugin-Repository auf den Server klonen:
+1- Plugin-Repository auf den Server klonen:
 ```bash
 git clone https://github.com/deinusername/mein-plugin.git /var/www/html/wp-content/plugins/mein-plugin
 ```
+2- Ins Plugin-Verzeichnis wechseln und Änderungen ziehen:
+```bash
+cd /var/www/html/wp-content/plugins/mein-plugin
+git pull origin main
+```
+3- Sicherstellen, dass die richtigen Dateirechte gesetzt sind:
+```bash
+chmod -R 755 dein-plugin
+chown -R www-data:www-data mein-plugin
+```
+
+## Nach dem Deployment 
+- Cache leeren
+- Datenbank-Änderungen testen
+- Fehlerprotokolle überprüfen (wp-content/debug.log bei aktivem Debug-Modus)
+- Performance testen
