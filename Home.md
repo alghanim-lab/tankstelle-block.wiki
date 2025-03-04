@@ -15,7 +15,7 @@ npx @wordpress/create-block@latest tankstelle-block --variant=dynamic
 
 ```pgsql
 src/
-│── frontend/ // test
+│── frontend/ # test
 │   │── components/
 │   │   │── BlockContent.js
 │   │   │── FuelStationCard.js
