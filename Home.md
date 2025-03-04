@@ -24,12 +24,12 @@ src/
 │   │── index.js
 │   │── fetchData.js
 │   │── filterSort.js
-│   │── view.js
 │── backend/
 │   │── render.php
 │   │── script.js
 │   │── tankstelle_list.php
 │── block.json
+│   view.js
 │── tankstelle-block.php
 ```
 ## Wichtige Dateien und deren Funktion
