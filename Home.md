@@ -12,24 +12,25 @@ Die initialen Dateien und die Struktur des Plugins wurden mit folgendem Befehl e
 npx @wordpress/create-block@latest tankstelle-block --variant=dynamic
 ```
 ##Ordnerstruktur 
+
 ```pgsql
 src/
-│── backend/
-│   │── render.php
-│   │── tankstelle_list.php
-│   │── tankstelle-block.php
 │── frontend/
-│   │── block.json
-│   │── blockcontent.js
+│   │── components/
+│   │   │── BlockContent.js
+│   │   │── FuelStationCard.js
+│   │   │── InspectorControls.js
 │   │── edit.js
+│   │── index.js
 │   │── fetchData.js
 │   │── filterSort.js
-│   │── fuelstationcard.js
-│   │── index.js
-│   │── inspectorControls.js
-│   │── script.js
 │   │── view.js
-
+│── backend/
+│   │── render.php
+│   │── script.js
+│   │── tankstelle_list.php
+│── block.json
+│── tankstelle-block.php
 ```
 ## Wichtige Dateien und deren Funktion
 Während der Entwicklung standen drei zentrale Dateien im Fokus:
