@@ -15,30 +15,23 @@ npx @wordpress/create-block@latest tankstelle-block --variant=dynamic
 
 ```pgsql
 src/
-│── frontend/ # test
-│   │── components/
-│   │   │── BlockContent.js
-│   │   │── FuelStationCard.js
-│   │   │── InspectorControls.js
-│   │── edit.js
-│   │── index.js
-│   │── fetchData.js
-│   │── filterSort.js
-│── backend/
-│   │── render.php
-│   │── script.js
-│   │── tankstelle_list.php
-│── block.json
-│   view.js
-│── tankstelle-block.php
+│── frontend/  # Enthält alle Dateien, die die edit.js-Funktionalität betreffen
+│   │── components/ 
+│   │   │── BlockContent.js      # Zeigt die gefilterten und sortierten Tankstellendaten an
+│   │   │── FuelStationCard.js   # Stellt eine einzelne Tankstelle als Karte dar
+│   │   │── InspectorControls.js # Enthält Steuerelemente für den Gutenberg-Block
+│   │── edit.js   # Bearbeitungsfunktion für den Gutenberg-Block
+│   │── index.js  # Haupteinstiegspunkt und Registrierung des Blocks in WordPress
+│   │── fetchData.js  # Holt Daten von der API
+│   │── filterSort.js  # Beinhaltet Funktionen zum Filtern und Sortieren der Tankstellendaten
+│── backend/  # Enthält alle Dateien, die für das Rendering mit render.php relevant sind
+│   │── render.php  # Rendert die Tankstellendaten im Backend
+│   │── script.js   # Backend-spezifische JavaScript-Logik (z. B. Sortierung & Live-Suche)
+│   │── tankstelle_list.php  # Generiert das HTML für die Tankstellenliste
+│── block.json  # Enthält Metadaten für den Gutenberg-Block
+│── tankstelle-block.php  # Registriert den Block im Backend
+
 ```
-## Wichtige Dateien und deren Funktion
-Während der Entwicklung standen drei zentrale Dateien im Fokus:
-- **block.json**: Enthält die Konfiguration und Metadaten des Blocks.
-- **edit.js**: Steuert die Darstellung und Bearbeitung im Gutenberg-Editor.
-- **render.php** (serverseitige): Verarbeitet die Daten und erzeugt den HTML-Output für den Block.
-- **script.js**: Enthält die clientseitige Logik für Sortierung und Live-Suche.
-- **tankstellen_list.php**: Generiert den HTML-Code für jede einzelne Tankstelle und hält damit die Hauptlogik von der Präsentation getrennt.
 
 ## Zusammenarbeit im Team
 Zur kollaborativen Entwicklung wurde das Projekt auf GitHub gehostet und mit Git verwaltet.
