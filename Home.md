@@ -11,7 +11,7 @@ Die initialen Dateien und die Struktur des Plugins wurden mit folgendem Befehl e
 ```sh
 npx @wordpress/create-block@latest tankstelle-block --variant=dynamic
 ```
-##Ordnerstruktur 
+## Ordnerstruktur 
 
 ```pgsql
 src/
